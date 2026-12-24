@@ -63,16 +63,31 @@ Në centipawn (100 = një ushtar), e bardha minus e zeza:
 
 ### Tabela e krahasimit
 
-| Depth | Algoritmi | Nyje (White) | Koha ms (White) | Best (White) | Nyje (Black) | Koha ms (Black) | Best (Black) |
-|---|---|---|---|---|---|---|---|
-| 1 | MiniMax | 9 | 0.8 | Qxd5 | 29 | 2.7 | Qxf3+ |
-| 1 | Alpha-Beta | 9 | 0.8 | Qxd5 | 29 | 2.8 | Qxf3+ |
-| 2 | MiniMax | 214 | 19.3 | Qxd5 | 508 | 48.6 | Qg5+ |
-| 2 | Alpha-Beta | 147 | 13.0 | Qxd5 | 309 | 29.4 | Qg5+ |
-| 3 | MiniMax | 4,547 | 416.9 | Qxd5 | 12,720 | 1,219.3 | Qxd4 |
-| 3 | Alpha-Beta | 873 | 77.9 | Qxd5 | 3,839 | 354.0 | Qxd4 |
-| 4 | MiniMax | 109,986 | 10,036.3 | Qxd5 | 289,748 | 37,680.5 | Qxd4 |
-| 4 | Alpha-Beta | 9,986 | 904.8 | Qxd5 | 19,368 | 1,853.9 | Qxd4 |
+**White to Move**
+
+| Search Depth | Algorithm | Nodes Explored | Execution Time (ms) | Best Move |
+|---|---|---|---|---|
+| 1 | MiniMax | 9 | 0.8 | Qxd5 |
+| 1 | Alpha-Beta | 9 | 0.8 | Qxd5 |
+| 2 | MiniMax | 214 | 19.3 | Qxd5 |
+| 2 | Alpha-Beta | 147 | 13.0 | Qxd5 |
+| 3 | MiniMax | 4,547 | 416.9 | Qxd5 |
+| 3 | Alpha-Beta | 873 | 77.9 | Qxd5 |
+| 4 | MiniMax | 109,986 | 10,036.3 | Qxd5 |
+| 4 | Alpha-Beta | 9,986 | 904.8 | Qxd5 |
+
+**Black to Move**
+
+| Search Depth | Algorithm | Nodes Explored | Execution Time (ms) | Best Move |
+|---|---|---|---|---|
+| 1 | MiniMax | 29 | 2.7 | Qxf3+ |
+| 1 | Alpha-Beta | 29 | 2.8 | Qxf3+ |
+| 2 | MiniMax | 508 | 48.6 | Qg5+ |
+| 2 | Alpha-Beta | 309 | 29.4 | Qg5+ |
+| 3 | MiniMax | 12,720 | 1,219.3 | Qxd4 |
+| 3 | Alpha-Beta | 3,839 | 354.0 | Qxd4 |
+| 4 | MiniMax | 289,748 | 37,680.5 | Qxd4 |
+| 4 | Alpha-Beta | 19,368 | 1,853.9 | Qxd4 |
 
 Kohët varen nga kompjuteri; numri i nyjeve është gjithmonë i njëjtë.
 

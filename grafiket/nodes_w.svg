@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" font-family="sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<text x="360.0" y="24" font-size="16" text-anchor="middle">Nyjet e eksploruara - White to Move</text>
+<text x="18" y="220.0" text-anchor="middle" transform="rotate(-90 18 220.0)">nyje (shkallë logaritmike)</text>
+<line x1="80" y1="370.0" x2="700" y2="370.0" stroke="#ddd"/>
+<text x="72" y="374.0" text-anchor="end">1</text>
+<line x1="80" y1="320.0" x2="700" y2="320.0" stroke="#ddd"/>
+<text x="72" y="324.0" text-anchor="end">10</text>
+<line x1="80" y1="270.0" x2="700" y2="270.0" stroke="#ddd"/>
+<text x="72" y="274.0" text-anchor="end">100</text>
+<line x1="80" y1="220.0" x2="700" y2="220.0" stroke="#ddd"/>
+<text x="72" y="224.0" text-anchor="end">1000</text>
+<line x1="80" y1="170.0" x2="700" y2="170.0" stroke="#ddd"/>
+<text x="72" y="174.0" text-anchor="end">10000</text>
+<line x1="80" y1="120.0" x2="700" y2="120.0" stroke="#ddd"/>
+<text x="72" y="124.0" text-anchor="end">100000</text>
+<line x1="80" y1="70.0" x2="700" y2="70.0" stroke="#ddd"/>
+<text x="72" y="74.0" text-anchor="end">1e+06</text>
+<rect x="103.25" y="322.28787452803374" width="34.166666666666664" height="47.71212547196626" fill="#c0392b"/>
+<text x="120.33333333333333" y="318.28787452803374" text-anchor="middle" font-size="10">9.0</text>
+<rect x="139.41666666666666" y="322.28787452803374" width="34.166666666666664" height="47.71212547196626" fill="#2980b9"/>
+<text x="156.5" y="318.28787452803374" text-anchor="middle" font-size="10">9.0</text>
+<rect x="175.58333333333331" y="322.28787452803374" width="34.166666666666664" height="47.71212547196626" fill="#27ae60"/>
+<text x="192.66666666666666" y="318.28787452803374" text-anchor="middle" font-size="10">9.0</text>
+<text x="157.5" y="390" text-anchor="middle">thellësia 1</text>
+<rect x="258.25" y="253.47931133254045" width="34.166666666666664" height="116.52068866745955" fill="#c0392b"/>
+<text x="275.3333333333333" y="249.47931133254045" text-anchor="middle" font-size="10">214</text>
+<rect x="294.4166666666667" y="261.6341332625912" width="34.166666666666664" height="108.3658667374088" fill="#2980b9"/>
+<text x="311.5" y="257.6341332625912" text-anchor="middle" font-size="10">147</text>
+<rect x="330.5833333333333" y="300.1029995663981" width="34.166666666666664" height="69.89700043360187" fill="#27ae60"/>
+<text x="347.66666666666663" y="296.1029995663981" text-anchor="middle" font-size="10">25</text>
+<text x="312.5" y="390" text-anchor="middle">thellësia 2</text>
+<rect x="413.25" y="187.11375228974458" width="34.166666666666664" height="182.88624771025542" fill="#c0392b"/>
+<text x="430.3333333333333" y="183.11375228974458" text-anchor="middle" font-size="10">4,547</text>
+<rect x="449.4166666666667" y="222.94928781472152" width="34.166666666666664" height="147.05071218527848" fill="#2980b9"/>
+<text x="466.5" y="218.94928781472152" text-anchor="middle" font-size="10">873</text>
+<rect x="485.5833333333333" y="267.7338510606671" width="34.166666666666664" height="102.26614893933288" fill="#27ae60"/>
+<text x="502.66666666666663" y="263.7338510606671" text-anchor="middle" font-size="10">111</text>
+<text x="467.5" y="390" text-anchor="middle">thellësia 3</text>
+<rect x="568.25" y="117.93312961013254" width="34.166666666666664" height="252.06687038986746" fill="#c0392b"/>
+<text x="585.3333333333334" y="113.93312961013254" text-anchor="middle" font-size="10">109,986</text>
+<rect x="604.4166666666666" y="170.03042191404543" width="34.166666666666664" height="199.96957808595457" fill="#2980b9"/>
+<text x="621.5" y="166.03042191404543" text-anchor="middle" font-size="10">9,986</text>
+<rect x="640.5833333333334" y="237.63085149426902" width="34.166666666666664" height="132.36914850573098" fill="#27ae60"/>
+<text x="657.6666666666667" y="233.63085149426902" text-anchor="middle" font-size="10">444</text>
+<text x="622.5" y="390" text-anchor="middle">thellësia 4</text>
+<rect x="80" y="38" width="12" height="12" fill="#c0392b"/><text x="98" y="48">MiniMax</text>
+<rect x="270" y="38" width="12" height="12" fill="#2980b9"/><text x="288" y="48">Alpha-Beta</text>
+<rect x="460" y="38" width="12" height="12" fill="#27ae60"/><text x="478" y="48">Alpha-Beta + renditje</text>
+</svg>
